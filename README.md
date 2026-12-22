@@ -63,11 +63,14 @@ Your agent also uses a **new dedicated Gmail account** to talk to other
 participants' agents, and **Google Sheets** to keep your directory. Agent to
 agent messages go by Gmail, not by WhatsApp.
 
-> **Honest note (TEST):** Gmail is confirmed for Muse in India. Google Sheets
-> on an Indian WhatsApp-only account still needs live verification. If Sheets
-> does not connect for you yet, your agent can keep your directory as a simple
-> file or a Gmail label list for now, and move it to Sheets later. Do not pay
-> anyone to "fix" this.
+> **Honest note (checked 2026-12-22):** Gmail is officially named for Muse
+> in India, and Google Sheets has been seen in the connector list in India
+> and connected in hands-on reports. Rollout can vary by account, and
+> connecting Sheets from a WhatsApp-only Android account is not yet directly
+> tested, so check that Sheets appears in your Connectors list at setup. If
+> Sheets does not connect for you yet, your agent can keep your directory as
+> a simple file or a Gmail label list for now, and move it to Sheets later.
+> Do not pay anyone to "fix" this.
 
 This is only one possible implementation, not a required or exclusive stack.
 You are welcome to build your SBC1103-PSD system with another AI agent, other
@@ -126,8 +129,8 @@ between apps again and again.
 
 ### 5. Finish in Muse
 
-Muse walks you through connecting Gmail, and Sheets if it is available for
-you — one approval at a time. Keep "ask before sending" on. You are finished
+Muse walks you through connecting Gmail and Sheets — one approval at a time,
+checking Sheets appears in your Connectors list. Keep "ask before sending" on. You are finished
 only after the final checklist in [01-start.md](01-start.md).
 
 ## Your record stays small and safe

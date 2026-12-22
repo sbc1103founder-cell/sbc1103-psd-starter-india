@@ -77,11 +77,14 @@ Safe defaults: **Ask me first. India only. Expiry 6 months. Marketing: No.**
 Copy [templates/setup-packet.md](templates/setup-packet.md). Fill in your
 details. Send it to Muse in your WhatsApp chat, in one message.
 
-Your agent then helps you connect Gmail, and Google Sheets if it is available
-for your account — one approval at a time.
+Your agent then helps you connect Gmail and Google Sheets — one approval at
+a time, checking Sheets appears in your Connectors list.
 
-> **Honest note (TEST):** Gmail is confirmed for Muse in India. Google Sheets
-> on an Indian WhatsApp-only account still needs live verification. If Sheets
+> **Honest note (checked 2026-12-22):** Gmail is officially named for Muse
+> in India, and Google Sheets has been seen in the connector list in India
+> and connected in hands-on reports. Rollout can vary by account, and
+> connecting Sheets from a WhatsApp-only Android account is not yet directly
+> tested, so check that Sheets appears in your Connectors list. If Sheets
 > does not connect yet, your agent keeps your directory as a simple file or a
 > Gmail label list for now, and moves it to Sheets later.
 

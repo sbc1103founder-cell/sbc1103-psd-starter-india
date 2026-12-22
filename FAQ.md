@@ -39,11 +39,13 @@ Only enter the code on Google's own screen. Never tell it to a caller.
 
 ## Google Sheets does not connect. What now?
 
-(TEST) Gmail is confirmed for Muse in India. Google Sheets on an Indian
-WhatsApp-only account still needs live verification. If Sheets does not
-connect yet, your agent keeps your directory as a simple file or a Gmail
-label list for now, and moves it to Sheets later. Do not pay anyone to fix
-this.
+Checked on 2026-12-22: Gmail is officially named for Muse in India, and
+Google Sheets has been seen in the connector list in India and connected in
+hands-on reports. Rollout can vary by account, and connecting Sheets from a
+WhatsApp-only Android account is not yet directly tested. First check that
+Sheets appears in your Connectors list. If Sheets does not connect yet, your
+agent keeps your directory as a simple file or a Gmail label list for now,
+and moves it to Sheets later. Do not pay anyone to fix this.
 
 ## How often does my agent check mail?
 

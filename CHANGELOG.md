@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-22 — Gmail and Google Sheets availability rechecked
+
+- Gmail is officially named for Muse in India. Google Sheets is not named in
+  Meta's India launch post, but it has been seen in the connector list in
+  India and connected in hands-on reports (2026-12-16 and 2026-12-21).
+- The guide's Sheets note is updated: Sheets is available in India, rollout
+  can vary by account, check it appears in your Connectors list at setup.
+  Connecting Sheets from a WhatsApp-only Android account is not yet directly
+  tested, so the fallback directory option stays.
+
 ## 2026-12-21 — Initial release
 
 First India starter guide for SBC1103-PSD.
