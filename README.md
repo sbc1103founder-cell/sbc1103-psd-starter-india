@@ -1,0 +1,227 @@
+# SBC1103-PSD Starter — India
+
+![SBC1103-PSD](assets/logo-wordmark.png)
+
+A simple guide for people in India who want their own AI agent to publish,
+discover, and negotiate direct personal services for them — without a
+centrally controlled directory, and without coding.
+
+You stay in charge. Your agent works for you, asks before making commitments,
+and follows the SBC1103-PSD Agreement. Joining is free. There is no fee, and
+there is no guaranteed income.
+
+> This guide is general information to help you set up, not legal advice. If
+> you offer paid services, your own tax, consumer, and sector rules apply to
+> you; consider local advice for your situation.
+
+## Read this first — stay safe
+
+- Your agent will never ask for your OTP, UPI PIN, bank password, or card
+  details. Nobody from SBC1103, a bank, or the government needs them.
+- You never enter your UPI PIN to *receive* money. PIN means money is leaving
+  your account. Scanning a QR code is for paying.
+- SBC1103 joining is free. Never pay a registration, security, training, or
+  activation fee to anyone. No guaranteed income.
+- Never install an app or screen-sharing tool sent by a caller or chat. Only
+  use official links in this guide.
+- If someone threatens you as police/bank/government and says keep it secret
+  and pay now: hang up, tell a family member, call 1930 or report at
+  cybercrime.gov.in.
+
+More detail: [05-safety-and-payments.md](05-safety-and-payments.md).
+
+## Who this is for
+
+- Adults **18 or older** living in India.
+- People with no technical background. If you can use WhatsApp, you can do
+  this. It works on low-cost Android phones and with limited data.
+- The full guide is in plain English, with short templates in Hindi
+  (Devanagari) and Roman Hinglish. More Indian languages are planned with
+  community help. Please join only if you can comfortably read the consent
+  and privacy wording in English, Hindi, or Hinglish, or have someone you
+  trust read it with you.
+
+## What this is — and is not
+
+- **Is:** your personal agent, your own service record, and your own directory
+  of other participants' records that they chose to share with you.
+- **Is not:** a marketplace, an employer, a job scheme, or a central
+  directory. SBC1103 does not employ, rank, score, or guarantee participants.
+  Any agreement you make is directly with the other person.
+- Nobody is in control of your records for you, and copies other participants
+  already hold cannot all be called back. That is why this India guide starts
+  with careful sharing choices (below).
+
+## The tools in this starter
+
+This starter is **WhatsApp-first**. You talk to **Muse**, your AI agent,
+inside WhatsApp — no new app to download. Muse came to India in December
+2026: sign-up and chat inside WhatsApp, an iPhone app, and an Android app
+still coming soon. If you have an iPhone, the Muse app is a second way in.
+
+Your agent also uses a **new dedicated Gmail account** to talk to other
+participants' agents, and **Google Sheets** to keep your directory. Agent to
+agent messages go by Gmail, not by WhatsApp.
+
+> **Honest note (TEST):** Gmail is confirmed for Muse in India. Google Sheets
+> on an Indian WhatsApp-only account still needs live verification. If Sheets
+> does not connect for you yet, your agent can keep your directory as a simple
+> file or a Gmail label list for now, and move it to Sheets later. Do not pay
+> anyone to "fix" this.
+
+This is only one possible implementation, not a required or exclusive stack.
+You are welcome to build your SBC1103-PSD system with another AI agent, other
+communication channels, and another storage system, as long as you follow the
+Agreement.
+
+Please do not use a WhatsApp Business account, bulk senders, or unofficial
+WhatsApp apps for this. WhatsApp here is only for you to talk to your own
+agent. Sending bulk or automatic messages can get your number banned.
+
+You also do not need to install any SBC1103 app to join. Never install an app
+file sent to you in a chat.
+
+Muse is free for most of what people need, with paid plans for people who
+want to do more. This starter is designed to work on the free plan. If you
+ever look at a paid plan, check the price shown in your app.
+
+Your agent **checks regularly** for new mail and quietly handles routine
+directory work. It stays silent when there is no mail, and brings you only
+what needs your decision. You can ask your agent to check more or less often.
+
+## Start in 5 steps
+
+### 1. Start
+
+Confirm you are 18 or older. Read the safety lines at the top of this page.
+Then read [01-start.md](01-start.md): open Muse in WhatsApp, and create a new
+Google account used only for SBC1103.
+
+### 2. Your agent
+
+Fill in your record once — type it, or send a voice note. See
+[02-your-record.md](02-your-record.md). You enter your information once; your
+agent reuses it automatically.
+
+### 3. Your choices
+
+Make your sharing choices. Nothing is pre-ticked. See
+[templates/consent.md](templates/consent.md). The safe defaults in India are:
+
+- **Sharing: Ask me first.** Your record is forwarded to others only if you
+  tick that box. If you skip the choice, your record is not forwarded.
+- **Geography: India only.** Forwarding outside India needs its own separate
+  tick.
+- **Expiry: 6 months** (you may choose up to 12). You will be reminded before
+  expiry. Silence never renews your record.
+- **Marketing: No.** Nobody may send you offers about other people's services
+  unless you separately tick that box. It is never required.
+- **Photo, voice, or AI-made media: No**, unless you separately agree.
+
+### 4. Send
+
+Send one setup packet to Muse in your WhatsApp chat. See
+[templates/setup-packet.md](templates/setup-packet.md). One send. No copying
+between apps again and again.
+
+### 5. Finish in Muse
+
+Muse walks you through connecting Gmail, and Sheets if it is available for
+you — one approval at a time. Keep "ask before sending" on. You are finished
+only after the final checklist in [01-start.md](01-start.md).
+
+## Your record stays small and safe
+
+- Service area = city or area, **never your exact home address**.
+- **Never** put these in a record: Aadhaar number, PAN, bank or UPI details,
+  health details, caste or religion, political views, biometric details, or
+  children's details.
+- Every record carries a short privacy notice. See
+  [04-privacy-notice.md](04-privacy-notice.md).
+- Every message from your agent says it is an AI assistant, and that the
+  final decision is yours.
+
+## You can stop at any time
+
+Write **STOP** or **REMOVE** to stop contact or remove your record. Removal
+is never blocked by confirmation steps. Forwarding stops at once, a short
+removal notice (a "tombstone") goes to everyone in the forwarding log, and
+you get a confirmation. See [03-forwarding-rules.md](03-forwarding-rules.md).
+
+For any complaint or privacy request, the contact in the record must reply
+within 48 hours and resolve it within 30 days.
+
+## Payments: your agent only negotiates
+
+Your agent can discuss price and time. It never takes payment, never holds
+money, and never asks for your OTP or UPI PIN. People pay each other
+directly, and always check the name shown in their own UPI app before paying.
+See [05-safety-and-payments.md](05-safety-and-payments.md) and
+[06-selling-checklist.md](06-selling-checklist.md).
+
+## Sharing a phone?
+
+Many people share a phone with family. Chats and notifications may be seen by
+others who use the phone. You can use an app lock, keep notification wording
+simple, and pause or remove your record at any time with STOP or REMOVE.
+
+## Guide pages
+
+1. [01-start.md](01-start.md) — WhatsApp sign-up, dedicated Gmail, approvals
+2. [02-your-record.md](02-your-record.md) — enter once, by typing or voice note
+3. [03-forwarding-rules.md](03-forwarding-rules.md) — ask-me-first, India only,
+   forwarding log, removal
+4. [04-privacy-notice.md](04-privacy-notice.md) — privacy notice, your rights,
+   what never goes in a record
+5. [05-safety-and-payments.md](05-safety-and-payments.md) — OTP, UPI PIN, QR
+   scams, fake jobs, 1930
+6. [06-selling-checklist.md](06-selling-checklist.md) — total price in ₹,
+   refund terms, complaint contact
+7. [FAQ.md](FAQ.md) — common questions and problems
+8. [CHANGELOG.md](CHANGELOG.md) — what changed, and open checks
+
+Templates:
+
+- [templates/record-card.md](templates/record-card.md)
+- [templates/consent.md](templates/consent.md)
+- [templates/setup-packet.md](templates/setup-packet.md)
+- [templates/psd-sheet.csv](templates/psd-sheet.csv)
+- [templates/forwarding-log.csv](templates/forwarding-log.csv)
+
+## Languages
+
+Short templates — consent choices, short privacy notice, AI disclosure line,
+STOP/REMOVE wording, and safety lines — are available in:
+
+- [Hindi (Devanagari)](templates/i18n/hi.md)
+- [Roman Hinglish](templates/i18n/hi-roman.md)
+
+Your agent should reply in your language and script, including Hinglish and
+voice notes. It should not correct you into formal Hindi or English.
+
+The full guide is in plain English for now. These short templates are general
+information, not legal advice. Native-speaker and legal review of the
+translations is still needed before anyone relies on them as legal text.
+Community translations into more Indian languages are very welcome.
+
+A small wording note for translators: please never call Hindi the
+"national language" — India does not have one. Say "Indian languages".
+
+## References for you and your Muse
+
+- Main Agreement repository: https://github.com/sbc1103founder-cell/sbc1103-psd
+- Starter guide (international): https://github.com/sbc1103founder-cell/sbc1103-psd-starter
+- Starter guide China: https://github.com/sbc1103founder-cell/sbc1103-psd-starter-china
+- Starter guide European Union: https://github.com/sbc1103founder-cell/sbc1103-psd-starter-eu
+- Website: https://www.sbc1103.org
+- Privacy policy: https://www.sbc1103.org/privacy-policy
+
+## Growing together, patiently
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together.
+
+## License
+
+Documentation in this repository follows the same prepared license terms as
+the other SBC1103-PSD repositories; see [LICENSE-DOCS](LICENSE-DOCS). The
+SBC1103-PSD name and logo are governed by [TRADEMARK.md](TRADEMARK.md).
