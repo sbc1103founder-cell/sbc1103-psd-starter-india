@@ -42,9 +42,10 @@ My consent choices (wording version IN-2026-12-21, chosen on [date]):
 
 Please do this, one approval at a time:
 1. Help me connect my dedicated Gmail. Keep "ask before sending" on.
-2. Help me connect Google Sheets if it is available for my account. If it is
-   not available yet, keep my directory as a simple file or a Gmail label
-   list for now, and tell me clearly. Do not promise Sheets until it works.
+2. Help me connect Google Sheets. It is available in India, but rollout can
+   vary by account, so first check it appears in my Connectors list. If it is
+   not available for my account yet, keep my directory as a simple file or a
+   Gmail label list for now, and tell me clearly.
 3. Create a Gmail filter: subject contains [SBC1103-PSD] means never send to
    Spam, apply label SBC1103-PSD. Check Spam whenever you check mail.
 4. Create my directory from templates/psd-sheet.csv. Keep it private, never
