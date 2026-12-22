@@ -75,7 +75,7 @@ More detail: [05-safety-and-payments.md](05-safety-and-payments.md).
 
 ## The tools in this starter
 
-This starter is **WhatsApp-first**. You talk to **Muse**, your AI agent,
+This starter is **WhatsApp-first**. You talk to your AI agent (Muse in these steps)
 inside WhatsApp — no new app to download. Muse came to India in December
 2026: sign-up and chat inside WhatsApp, an iPhone app, and an Android app
 still coming soon. If you have an iPhone, the Muse app is a second way in.
@@ -231,7 +231,7 @@ Community translations into more Indian languages are very welcome.
 A small wording note for translators: please never call Hindi the
 "national language" — India does not have one. Say "Indian languages".
 
-## References for you and your Muse
+## References for you and your AI agent
 
 - Main Agreement repository: https://github.com/sbc1103founder-cell/sbc1103-psd
 - Starter guide (international): https://github.com/sbc1103founder-cell/sbc1103-psd-starter
